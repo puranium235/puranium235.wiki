@@ -14,6 +14,7 @@ export const HeaderWrapper = styled.header`
 ```
 이후 import해서 default style을 가진 태그처럼 사용
 ### Styled components 만들기 - text
+```
 import { css } from 'styled-components';
 
 export const text = css`
