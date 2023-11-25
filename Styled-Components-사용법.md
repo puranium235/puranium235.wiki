@@ -24,3 +24,29 @@ export const text = css`
 `
 ```
 이후 import해서 text 태그(또는 css prop이 들어가는 다양한 태그)의 css prop으로 넣어주기
+### styled.div.withConfig
+- displayName
+- componentId
+- theme
+- attrs
+- forwardProps
+- shouldForwardProp
+- targetComponent
+- rootShouldForwardProp
+### 기존 컴포넌트에 스타일 추가하기
+```JavaScript
+import { styled } from 'styled-components';
+import { NavLink } from 'react-router-dom';
+
+export const MenuLink = styled(NavLink)`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  width: 62px;
+  height: 62px;
+  padding: 4px;
+
+  border-radius: 50%;
+```
