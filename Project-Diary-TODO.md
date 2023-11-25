@@ -1,5 +1,5 @@
 ### Convention
-[ ] FE code convention
+[] FE code convention
 [ ] issue template
 [ ] PR template
 [x] File structure
