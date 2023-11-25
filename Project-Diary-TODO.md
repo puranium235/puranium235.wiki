@@ -9,3 +9,4 @@
 - CSS grid
 - JIRA
 - React setup
+- Testing tools
