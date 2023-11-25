@@ -6,6 +6,7 @@ npm install styled-components
 ```JavaScript
 import { styled } from 'styled-components';
 
+// styled.${태그명}
 export const HeaderWrapper = styled.header`
   color: #20b2aa;
   font: 25px bold;
@@ -34,6 +35,7 @@ export const text = css`
 - targetComponent
 - rootShouldForwardProp
 ### 기존 컴포넌트에 스타일 추가하기
+// NavLink가 기존 컴포넌트
 ```JavaScript
 import { styled } from 'styled-components';
 import { NavLink } from 'react-router-dom';
