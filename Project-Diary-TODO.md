@@ -5,7 +5,7 @@
 - ~~File structure~~
 
 ### Skills
-- Styled Components
+- ~~Styled Components~~
 - CSS grid
 - JIRA
 - React setup
