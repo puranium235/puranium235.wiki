@@ -1,9 +1,9 @@
 ### install
-```
+```bash
 npm install styled-components
 ```
 ### Styled components 만들기 - tag
-```
+```JavaScript
 import { styled } from 'styled-components';
 
 export const HeaderWrapper = styled.header`
@@ -14,7 +14,7 @@ export const HeaderWrapper = styled.header`
 ```
 이후 import해서 default style을 가진 태그처럼 사용
 ### Styled components 만들기 - text
-```
+```JavaScript
 import { css } from 'styled-components';
 
 export const text = css`
