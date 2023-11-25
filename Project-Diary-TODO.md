@@ -6,5 +6,6 @@
 
 ### Skills
 - Styled Components
+- CSS grid
 - JIRA
 - React setup
