@@ -1,6 +1,6 @@
 ### Convention
 - FE code convention
-- issue template
+- ~~issue template~~
 - PR template
 - ~~File structure~~
 
