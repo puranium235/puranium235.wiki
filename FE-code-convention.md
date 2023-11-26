@@ -69,6 +69,7 @@ const Component = (props) => {
 - `css prop`은 스타일 파일의 가장 하단에 위치한다.
 ```JavaScript
 <AddButton css={S.addButton} />
+```
 ## CSS
 ### 크기 단위
 - %, px만 사용한다.
