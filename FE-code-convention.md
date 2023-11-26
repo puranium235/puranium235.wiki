@@ -25,7 +25,7 @@ export defult Component;
 export const a = () => {}
 ```
 ### 정적 파일
-- svg 파일은 index.ts에서 ReactComponent로 한번에 내보낸다.
+- svg 파일은 index.js에서 ReactComponent로 한번에 내보낸다.
 ```JavaScript
 // index.js
 export { ReactComponent as KBCardLogo } from './kb.svg';
