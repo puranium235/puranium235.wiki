@@ -57,6 +57,7 @@ const Component = (props) => {
           text,
           ...rest 
          } = props;
+```
 ### Event Handler
 - 컴포넌트의 prop으로 넘기는 이벤트 핸들러는 on 접두사를 붙인다.
 - 이벤트를 직접 처리하는 함수는 handle + 명사 + 동사 형태로 작명한다.
