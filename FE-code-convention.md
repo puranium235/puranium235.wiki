@@ -14,6 +14,28 @@ Button.stories.js
 ```JavaScript
 const LIMIT = 3
 ```
+### 변수
+- 변수는 `camelCase`로 작성한다.
+- `const`를 지향하고, `var`는 절대 사용하지 않는다.
+- `boolean` 타입의 변수는 `is/has/can` 접두사를 붙인다.
+- 범용적인 약어는 그대로 사용한다.
+### 함수
+- 함수는 `camelCase`로 작성한다.
+- `boolean` 타입을 반환하는 함수는 `is/has/can` 접두사를 붙인다.
+- API를 호출하는 함수는 아래의 명명규칙에 따라 접두사를 붙여야 한다.
+```JavaScript
+// GET - "fetch-*"
+const fetchSchedule = () => {}
+
+// POST - "send-*"
+const sendSchedule = () => {}
+
+// PATCH - "modify-*"
+const modifySchedule = () => {}
+
+// DELETE - "delete-*"
+const deleteSchedule = () => {}
+```
 ## import/export
 ### 모듈
 - 컴포넌트의 경우에는 `export default`를 수행한다.
