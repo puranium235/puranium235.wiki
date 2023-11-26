@@ -42,8 +42,7 @@ body:
         - label: 모두 완료했습니다
           required: true
 ```
-로 작성했는데 계속 expected key가 없다고 오류가 생겼다.
 
 ### 해결
-attributes의 description과 placeholder를 따옴표로 감쌌더니 해결되었다.
+attributes의 description과 placeholder를 따옴표로 감쌌더니 해결되었다.  
 (근데 다른데에서는 안감싸도 되던데 왜 오류가 나는지 모르겠다)
