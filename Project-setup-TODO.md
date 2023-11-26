@@ -1,8 +1,9 @@
 ### Convention
-- FE code convention
+- ~~FE code convention~~
 - ~~issue template~~
 - ~~PR template~~
 - ~~File structure~~
+- git strategy
 
 ### Skills
 - ~~Styled Components~~
