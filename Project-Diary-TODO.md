@@ -6,6 +6,7 @@
 
 ### Skills
 - ~~Styled Components~~
+- Prop-types
 - CSS grid
 - JIRA
 - React setup
