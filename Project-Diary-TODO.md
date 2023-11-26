@@ -1,7 +1,7 @@
 ### Convention
 - FE code convention
 - ~~issue template~~
-- PR template
+- ~~PR template~~
 - ~~File structure~~
 
 ### Skills
