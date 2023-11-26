@@ -8,7 +8,8 @@ Button.jsx
 Button.styled.jsx
 Button.stories.js
 ```
-## 변수명 [변수명에 자주 사용되는 단어](https://github.com/puranium235/puranium235/wiki/%EB%B3%80%EC%88%98%EB%AA%85%EC%97%90-%EC%9E%90%EC%A3%BC-%EC%82%AC%EC%9A%A9%EB%90%98%EB%8A%94-%EB%8B%A8%EC%96%B4)
+## 변수명 
+[변수명에 자주 사용되는 단어](https://github.com/puranium235/puranium235/wiki/%EB%B3%80%EC%88%98%EB%AA%85%EC%97%90-%EC%9E%90%EC%A3%BC-%EC%82%AC%EC%9A%A9%EB%90%98%EB%8A%94-%EB%8B%A8%EC%96%B4)
 ### 상수
 - 상수는 대문자 `SNAKE_CASE`로 작성한다
 ```JavaScript
