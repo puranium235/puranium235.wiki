@@ -1,11 +1,11 @@
 ## Basic
 ### Start
 ```html
-index.html
+// index.html
 <canvas id="my-canvas">대체 콘텐츠</canvas>
 ```
 ```JavaScript
-style.js
+// style.js
 const canvas = document.querySelector('canvas');
 
 // canvas의 2d 렌더링 컨텍스트에 접근
