@@ -37,6 +37,13 @@ const rName = /.*/;
 ```JavaScript
 <MyComponent onNameChange={handleNameChange} />
 ```
+### 폴더
+- 기본 : `camelCase`
+- 컴포넌트 : `PascalCase`
+### 파일
+- 컴포넌트의 경우 `.jsx`
+- 그 외에 `.js`
+- customHook의 경우 `use+함수명`
 ### styled-component 태그
 - 전체 영역: Container
 - 영역의 묶음: {Name}Area
@@ -49,13 +56,6 @@ const rName = /.*/;
   </ContentsArea>
 </Container>
 ```
-### 폴더
-- 기본 : `camelCase`
-- 컴포넌트 : `PascalCase`
-### 파일
-- 컴포넌트의 경우 `.jsx`
-- 그 외에 `.js`
-- customHook의 경우 `use+함수명`
 ## import/export
 ### 모듈
 - 컴포넌트의 경우에는 `export default`를 수행한다.
