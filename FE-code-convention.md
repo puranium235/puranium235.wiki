@@ -161,4 +161,4 @@ if(true){
 ```
 ### ESLint, Prettier
 - Airbnb 규칙을 기본으로 한다.
-- .eslintrc와 .prettierrc 파일을 참고한다.
+- `.eslintrc`와 `.prettierrc` 파일을 참고한다.
