@@ -21,7 +21,7 @@ const LIMIT = 3
 - `const`를 지향하고, `var`는 절대 사용하지 않는다.
 - `boolean` 타입의 변수는 `is/has/can` 접두사를 붙인다.
 - 배열은 복수형으로 사용한다.
-- 정규표현식은 r로 시작한다.
+- 정규표현식은 `r`로 시작한다.
 ```JavaScript
 const isLoggedIn = true;
 const numbers = [];
@@ -32,15 +32,15 @@ const rName = /.*/;
 - `boolean` 타입을 반환하는 함수는 `is/has/can` 접두사를 붙인다.
 - API를 호출하는 함수는 `get/post/patch/del`중 해당하는 접두사를 붙인다.
 ### Event Handler
-- 컴포넌트의 prop으로 넘기는 이벤트 핸들러는 on 접두사를 붙인다.
-- 이벤트를 직접 처리하는 함수는 handle + 명사 + 동사 형태로 작명한다.
+- 컴포넌트의 `prop`으로 넘기는 이벤트 핸들러는 `on` 접두사를 붙인다.
+- 이벤트를 직접 처리하는 함수는 `handle + 명사 + 동사` 형태로 작명한다.
 ```JavaScript
 <MyComponent onNameChange={handleNameChange} />
 ```
 ### styled-component 태그
-- 전체 영역: Container
-- 영역의 묶음: {Name}Area
-- 의미없는 태그: <>
+- 전체 영역: `Container`
+- 영역의 묶음: `{Name}Area`
+- 의미없는 태그: `<>`
 ```html
 <Container>
   <ContentsArea>
@@ -67,7 +67,7 @@ export defult Component;
 export const a = () => {}
 ```
 ### 정적 파일
-- svg 파일은 index.js에서 ReactComponent로 한번에 내보낸다.
+- `svg` 파일은 `index.js`에서 `ReactComponent`로 한번에 내보낸다.
 ```JavaScript
 // index.js
 export { ReactComponent as KBCardLogo } from './kb.svg';
@@ -75,7 +75,7 @@ export { ReactComponent as KBCardLogo } from './kb.svg';
 // import
 import { KBCardLogo } from '../../assets/svg';
 ```
-- .jpg, .png와 같은 일반이미지는 src 링크를 import해 사용한다.
+- `.jpg`, `.png`와 같은 일반이미지는 src 링크를 import해 사용한다.
 ```JavaScript
 import baemin from '../../../assets/image/baemin.png';
 ```
@@ -98,7 +98,7 @@ const Component = (props) => {
 ```
 ### 스타일 파일
 - 모든 css는 style 파일에 선언한다.
-- 사용자 정의 컴포넌트의 경우 styled component로, 기존 컴포넌트의 경우 css prop으로 사용한다.
+- 사용자 정의 컴포넌트의 경우 `styled component`로, 기존 컴포넌트의 경우 `css prop`으로 사용한다.
 ```JavaScript
 import * as S from './Component.styled'
 ```
